@@ -1,0 +1,15 @@
+ResNeXt
+  run_dir: ./runs/resnext50_32x4d/20260128_170835
+  best  : epoch 30, val_acc 0.942600
+  last  : epoch 30, val_acc 0.942600
+
+ConvNeXt
+  run_dir: ./runs/convnext_tiny_custom/20260129_221944
+  best  : epoch 29, val_acc 0.922400
+  last  : epoch 30, val_acc 0.921500
+
+Swin-T
+  run_dir: ./runs/swin_tiny/20260129_104345
+  best  : epoch 30, val_acc 0.811000
+  last  : epoch 30, val_acc 0.811000
+

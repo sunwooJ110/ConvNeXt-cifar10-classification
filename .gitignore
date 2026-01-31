@@ -1,0 +1,40 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ===== Virtual Environment =====
+venv/
+env/
+.venv/
+
+# ===== PyTorch =====
+*.pth
+*.pt
+*.ckpt
+
+# ===== Data =====
+data/
+datasets/
+
+# ===== Logs & Runs =====
+runs/
+logs/
+*.csv
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Notebooks =====
+.ipynb_checkpoints/

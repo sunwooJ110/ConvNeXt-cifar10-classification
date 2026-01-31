@@ -1,0 +1,3 @@
+model: convnext_tiny_custom
+drop_path: 0.1
+layer_scale_init: 0.000001
